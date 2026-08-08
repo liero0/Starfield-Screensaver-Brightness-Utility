@@ -13,3 +13,6 @@ Full-Screen Rendering: Uses borderless maximization (TopMost, hidden taskbar/cur
 
 compile:
 C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe /r:System.Management.dll /target:winexe /win32icon:"starfield sim.ico" /out:Starfield.exe Starfield.cs
+
+
+<img width="555" height="312" alt="image" src="https://github.com/user-attachments/assets/6a76dfcc-2c0e-4eff-9c2e-29f651ee8aba" />
