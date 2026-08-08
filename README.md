@@ -1,2 +1,15 @@
 # Starfield-Screensaver-Brightness-Utility
-This application is a screensaver and animated starfield simulation built for laptop use. It draws an animated starfield, manages display power timeouts while active, and temporarily dims the display, to keep the laptop awake from sleeping, yet minimal screen brightness.
+The nostalgic Windows screensaver style "flying through stars" animation. It starts in full screen and also dims the screen to minimum. Perfect for keeping the computer running, never to let it sleep, yet minimally distractive with the dim screen.
+
+Arrow keys:
+Left/right: decrease/increase the number of stars.
+Up/down: increase/decrease the flying speed
+
+Display Management: Uses standard Win32 kernel APIs (SetThreadExecutionState) to temporarily prevent the display from entering sleep mode while rendering.
+
+WMI Hardware Interaction: Queries root\WMI (WmiMonitorBrightnessMethods) to record and temporarily adjust display brightness, restoring the original value upon exit.
+
+Full-Screen Rendering: Uses borderless maximization (TopMost, hidden taskbar/cursor) purely to achieve a full-screen screensaver aesthetic.
+
+compile:
+C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe /r:System.Management.dll /target:winexe /win32icon:"starfield sim.ico" /out:Starfield.exe Starfield.cs
